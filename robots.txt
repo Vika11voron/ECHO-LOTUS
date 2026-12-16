@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /private/
+
+Sitemap: https://echo-lotus-46n4-pied.vercel.app/sitemap.xml
